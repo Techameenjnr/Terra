@@ -1,6 +1,6 @@
 # Terra Trivia
 
-Terra Trivia is a Python-based quiz web app with a clean, modern interface, account sign-in, leaderboard tracking, and category-based trivia challenges.
+Terra Trivia is an ai assisted  Python-based quiz web app with a clean, modern interface, account sign-in, leaderboard tracking, and category-based trivia challenges. it is built using vs code copilot agent
 
 ## Features
 
